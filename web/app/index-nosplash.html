@@ -1,20 +1,12 @@
 <!doctype html>
 <html lang="en-us">
    <head>
-        <title>src</title>
+        <title>TmGmjam.ver.1</title>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <style>
             body {
               background-color: black;
-              margin: 0; 
-              padding: 0;
-              box-sizing: border-box;
-              width: 100%;
-              height: 100%;
-              height: 100dvh; /* Dynamic viewport that excludes browser UI bars */
-              overflow: hidden;
-              position: fixed; /* Prevents scrolling on mobile */
             }
             body > div {
                 position: absolute;
@@ -36,32 +28,6 @@
                 box-shadow: 0 2px 3px rgba(0,0,0,.5) inset;
                 width: 50%;
                 height: 8px
-            }
-            /* Support for mobile devices */
-            @media screen and (max-width: 768px) {
-              body > div {
-                width: 100vw;
-                height: 100vh;
-                height: 100dvh; /* Dynamic height excluding browser UI bars */
-                min-height: -webkit-fill-available; /* Safari on iOS */
-                min-height: stretch; /* Generic fallback */
-              }
-
-              html, body {
-                min-height: -webkit-fill-available; /* Safari on iOS */
-                min-height: stretch; /* Generic fallback */
-              }
-            }
-
-            /* Specific support for iOS Safari */
-            @supports (-webkit-touch-callout: none) {
-              body > div {
-                height: -webkit-fill-available;
-              }
-
-              html, body {
-                height: -webkit-fill-available;
-              }
             }
         </style>
     </head>
@@ -210,7 +176,7 @@ k.p.toString(16)+", data=0x"+p.toString(16)))}return m};t.L=function(a){this.j=a
 						    break;
 				    }
 			    };
-          xml.open('GET', "src.bin", true);
+          xml.open('GET', "TmGmjam.ver.1.bin", true);
           xml.responseType = 'arraybuffer';
           xml.send(null);
     </script>
